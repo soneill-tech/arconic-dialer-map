@@ -1,257 +1,145 @@
 {
- "month": "2026-11",
- "as_of": "2026-11-25",
+ "month": "2026-12",
+ "as_of": "2026-12-02",
  "source": "TPRO Summary Bot Bill To export (terminal 129) x TPRO-vs-HubSpot ownership sheet",
- "loads": 1187,
- "total_gp": 413738.18,
+ "loads": 72,
+ "total_gp": 17797.75,
  "note": "Account-level GP assigned to reps via HubSpot ownership; 'possible match' rows are unverified (gp_unverified). Steve = Steve-owned (out of rep GP). Unassigned = no/unclear owner.",
- "generated_at": "2026-11-25T14:12:20-06:00",
+ "generated_at": "2026-12-02T09:06:49-06:00",
  "reps": [
   {
    "rep": "Kili",
-   "gp": 293592.06,
-   "gp_verified": 293592.06,
+   "gp": 11970.8,
+   "gp_verified": 11970.8,
    "gp_unverified": 0.0,
    "customers": [
     {
      "customer": "Arconic US, LLC c/o BLUJAY",
-     "gp": 238813.57,
+     "gp": 8075.99,
      "match": "verified"
     },
     {
      "customer": "Arconic US, LLC c/o CT Logistics Team 8",
-     "gp": 7171.33,
+     "gp": 792.61,
      "match": "verified"
     },
     {
      "customer": "Howmet Aerospace c/o CT Logistics Team 3",
-     "gp": 46732.16,
-     "match": "verified"
-    },
-    {
-     "customer": "Reliable Silver Corporation",
-     "gp": 875.0,
+     "gp": 3102.2,
      "match": "verified"
     }
    ]
   },
   {
    "rep": "Simran",
-   "gp": 30076.61,
-   "gp_verified": 27826.61,
-   "gp_unverified": 2250.0,
+   "gp": -226.75,
+   "gp_verified": -226.75,
+   "gp_unverified": 0.0,
    "customers": [
     {
-     "customer": "CitiTrends Inc c/o Technical Traffic Solutions",
-     "gp": 2250.0,
-     "match": "possible match - unverified"
-    },
-    {
-     "customer": "Hanwha Materials Savannah LLC",
-     "gp": 689.22,
-     "match": "verified"
-    },
-    {
      "customer": "Kaiser Aluminum c/o US Bank",
-     "gp": 27137.39,
+     "gp": -226.75,
      "match": "verified"
     }
    ]
   },
   {
    "rep": "Nick",
-   "gp": 68029.87,
-   "gp_verified": 69675.6,
-   "gp_unverified": -1645.73,
+   "gp": 3634.06,
+   "gp_verified": 3424.06,
+   "gp_unverified": 210.0,
    "customers": [
     {
      "customer": "3M c/o Data2Logistics - 3MCP01 - CHI",
-     "gp": 7.92,
+     "gp": -180.52,
      "match": "verified"
     },
     {
      "customer": "Aleris International",
-     "gp": 10468.88,
-     "match": "verified"
-    },
-    {
-     "customer": "Boart Longyear c/o Software Solution",
-     "gp": 1995.0,
+     "gp": 960.86,
      "match": "verified"
     },
     {
      "customer": "Cass Information Systems, Inc.",
-     "gp": 3831.85,
+     "gp": -592.88,
      "match": "verified"
     },
     {
-     "customer": "DSB Technologies",
-     "gp": 445.0,
-     "match": "verified"
-    },
-    {
-     "customer": "Flow Pro Products, Inc.",
-     "gp": 315.0,
-     "match": "verified"
-    },
-    {
-     "customer": "Indevco Plastics - Longview",
-     "gp": -269.0,
-     "match": "verified"
-    },
-    {
-     "customer": "Leaf Home c/o Uber Freight",
-     "gp": 3283.0,
-     "match": "verified"
+     "customer": "DJ Direct Inc",
+     "gp": 95.0,
+     "match": "possible match - unverified"
     },
     {
      "customer": "MJ Kellner",
-     "gp": -1645.73,
+     "gp": 115.0,
      "match": "possible match - unverified"
     },
     {
      "customer": "MSC",
-     "gp": 31733.35,
+     "gp": 2324.17,
      "match": "verified"
     },
     {
      "customer": "Novelis Corporation",
-     "gp": 16130.6,
-     "match": "verified"
-    },
-    {
-     "customer": "NXA USA",
-     "gp": 918.0,
-     "match": "verified"
-    },
-    {
-     "customer": "Verista",
-     "gp": 816.0,
+     "gp": 912.43,
      "match": "verified"
     }
    ]
   },
   {
    "rep": "Mia",
-   "gp": 18385.64,
-   "gp_verified": 13736.97,
-   "gp_unverified": 4648.67,
+   "gp": 1694.64,
+   "gp_verified": 1094.64,
+   "gp_unverified": 600.0,
    "customers": [
     {
      "customer": "Dix Block and Supply Company Inc",
-     "gp": 295.0,
-     "match": "verified"
-    },
-    {
-     "customer": "Frulact USA LLC",
-     "gp": 2615.5,
-     "match": "verified"
-    },
-    {
-     "customer": "Integrity Beverage, Inc.",
-     "gp": 50.0,
-     "match": "possible match - unverified"
-    },
-    {
-     "customer": "Killick Aerospace Limited",
-     "gp": 690.0,
-     "match": "verified"
-    },
-    {
-     "customer": "Manufacturing & Assembly International",
-     "gp": 277.37,
+     "gp": 395.0,
      "match": "verified"
     },
     {
      "customer": "Nibco c/o US Bank",
-     "gp": 1479.07,
+     "gp": 204.64,
      "match": "verified"
     },
     {
      "customer": "Redford Building Supply",
-     "gp": 640.0,
+     "gp": 495.0,
      "match": "verified"
     },
     {
      "customer": "Spectrum Foods, Inc.",
-     "gp": 4598.67,
+     "gp": 600.0,
      "match": "possible match - unverified"
-    },
-    {
-     "customer": "STI Holdings, Inc. dba Stoughton Parts Sales, LLC",
-     "gp": 5115.03,
-     "match": "verified"
-    },
-    {
-     "customer": "TIMAC AGRO USA Inc",
-     "gp": 1000.0,
-     "match": "verified"
-    },
-    {
-     "customer": "Ulbrich Shaped Wire",
-     "gp": 1350.0,
-     "match": "verified"
-    },
-    {
-     "customer": "United Alloys & Metals",
-     "gp": 275.0,
-     "match": "verified"
     }
    ]
   },
   {
    "rep": "Addie",
-   "gp": 3704.0,
-   "gp_verified": 3520.0,
-   "gp_unverified": 184.0,
+   "gp": 725.0,
+   "gp_verified": 725.0,
+   "gp_unverified": 0.0,
    "customers": [
     {
      "customer": "Bronco Industrial Services LLC",
-     "gp": 3795.0,
-     "match": "verified"
-    },
-    {
-     "customer": "H.J. Martin & Son, Inc",
-     "gp": 184.0,
-     "match": "possible match - unverified"
-    },
-    {
-     "customer": "Texas Liquidation, LLC",
-     "gp": -275.0,
+     "gp": 725.0,
      "match": "verified"
     }
    ]
   },
   {
    "rep": "Nathan",
-   "gp": -850.0,
-   "gp_verified": -850.0,
+   "gp": 0.0,
+   "gp_verified": 0.0,
    "gp_unverified": 0.0,
-   "customers": [
-    {
-     "customer": "Silpro, LLC",
-     "gp": -850.0,
-     "match": "verified"
-    },
-    {
-     "customer": "Sunnyside Egg Co.",
-     "gp": 0.0,
-     "match": "verified"
-    }
-   ]
+   "customers": []
   },
   {
    "rep": "Steve",
-   "gp": 800.0,
-   "gp_verified": 800.0,
+   "gp": 0.0,
+   "gp_verified": 0.0,
    "gp_unverified": 0.0,
-   "customers": [
-    {
-     "customer": "R2 Companies",
-     "gp": 800.0,
-     "match": "Steve-owned (out of rep GP)"
-    }
-   ]
+   "customers": []
   },
   {
    "rep": "Unassigned",
