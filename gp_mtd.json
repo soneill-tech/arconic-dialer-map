@@ -2,20 +2,20 @@
  "month": "2026-12",
  "as_of": "2026-12-07",
  "source": "TPRO Summary Bot Bill To export (terminal 129) x TPRO-vs-HubSpot ownership sheet",
- "loads": 280,
- "total_gp": 88436.49,
+ "loads": 287,
+ "total_gp": 86415.16,
  "note": "Account-level GP assigned to reps via HubSpot ownership; 'possible match' rows are unverified (gp_unverified). Steve = Steve-owned (out of rep GP). Unassigned = no/unclear owner.",
- "generated_at": "2026-12-07T11:27:23-06:00",
+ "generated_at": "2026-12-07T16:40:54-06:00",
  "reps": [
   {
    "rep": "Kili",
-   "gp": 68938.54,
-   "gp_verified": 68938.54,
+   "gp": 66734.42,
+   "gp_verified": 66734.42,
    "gp_unverified": 0.0,
    "customers": [
     {
      "customer": "Arconic US, LLC c/o BLUJAY",
-     "gp": 58882.01,
+     "gp": 56677.89,
      "match": "verified"
     },
     {
@@ -37,13 +37,13 @@
   },
   {
    "rep": "Simran",
-   "gp": 2450.71,
+   "gp": 2575.71,
    "gp_verified": 2615.71,
-   "gp_unverified": -165.0,
+   "gp_unverified": -40.0,
    "customers": [
     {
      "customer": "CitiTrends Inc c/o Technical Traffic Solutions",
-     "gp": -165.0,
+     "gp": -40.0,
      "match": "possible match - unverified"
     },
     {
@@ -113,9 +113,9 @@
   },
   {
    "rep": "Mia",
-   "gp": 7234.56,
+   "gp": 7292.35,
    "gp_verified": 5807.16,
-   "gp_unverified": 1427.4,
+   "gp_unverified": 1485.19,
    "customers": [
     {
      "customer": "Dix Block and Supply Company Inc",
@@ -134,7 +134,7 @@
     },
     {
      "customer": "Spectrum Foods, Inc.",
-     "gp": 1427.4,
+     "gp": 1485.19,
      "match": "possible match - unverified"
     },
     {
