@@ -859,6 +859,37 @@
    "gp_as_of": "2026-12-03",
    "derived": false,
    "written_at": "2026-12-03T10:36:09-06:00"
+  },
+  "2026-12-07": {
+   "gp": {
+    "Kili": {
+     "rank": 2,
+     "pct": 23.0
+    },
+    "Nick": {
+     "rank": 5,
+     "pct": 11.4
+    },
+    "Mia": {
+     "rank": 1,
+     "pct": 24.1
+    },
+    "Simran": {
+     "rank": 3,
+     "pct": 16.3
+    },
+    "Addie": {
+     "rank": 4,
+     "pct": 14.5
+    },
+    "Nathan": {
+     "rank": 6,
+     "pct": 0.0
+    }
+   },
+   "gp_as_of": "2026-12-07",
+   "derived": false,
+   "written_at": "2026-12-07T11:27:23-06:00"
   }
  }
 }
