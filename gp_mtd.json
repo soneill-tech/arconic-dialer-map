@@ -2,30 +2,30 @@
  "month": "2026-12",
  "as_of": "2026-12-09",
  "source": "TPRO Summary Bot Bill To export (terminal 129) x TPRO-vs-HubSpot ownership sheet",
- "loads": 404,
- "total_gp": 105633.99,
+ "loads": 494,
+ "total_gp": 126914.16,
  "note": "Account-level GP assigned to reps via HubSpot ownership; 'possible match' rows are unverified (gp_unverified). Steve = Steve-owned (out of rep GP). Unassigned = no/unclear owner.",
- "generated_at": "2026-12-09T08:51:27-06:00",
+ "generated_at": "2026-12-09T19:01:11-06:00",
  "reps": [
   {
    "rep": "Kili",
-   "gp": 80857.08,
-   "gp_verified": 80857.08,
+   "gp": 87090.56,
+   "gp_verified": 87090.56,
    "gp_unverified": 0.0,
    "customers": [
     {
      "customer": "Arconic US, LLC c/o BLUJAY",
-     "gp": 67067.4,
+     "gp": 71346.89,
      "match": "verified"
     },
     {
      "customer": "Howmet Aerospace c/o CT Logistics Team 3",
-     "gp": 9670.9,
+     "gp": 11499.89,
      "match": "verified"
     },
     {
      "customer": "Arconic US, LLC c/o CT Logistics Team 8",
-     "gp": 3718.78,
+     "gp": 3843.78,
      "match": "verified"
     },
     {
@@ -37,31 +37,31 @@
   },
   {
    "rep": "Simran",
-   "gp": 5651.38,
-   "gp_verified": 5596.38,
-   "gp_unverified": 55.0,
+   "gp": 5922.29,
+   "gp_verified": 5872.29,
+   "gp_unverified": 50.0,
    "customers": [
     {
      "customer": "Kaiser Aluminum c/o US Bank",
-     "gp": 5596.38,
+     "gp": 5872.29,
      "match": "verified"
     },
     {
      "customer": "CitiTrends Inc c/o Technical Traffic Solutions",
-     "gp": 55.0,
+     "gp": 50.0,
      "match": "possible match - unverified"
     }
    ]
   },
   {
    "rep": "Nick",
-   "gp": 10139.99,
-   "gp_verified": 9817.49,
-   "gp_unverified": 322.5,
+   "gp": 24456.21,
+   "gp_verified": 24057.71,
+   "gp_unverified": 398.5,
    "customers": [
     {
      "customer": "MSC",
-     "gp": 9870.69,
+     "gp": 21755.11,
      "match": "verified"
     },
     {
@@ -85,19 +85,19 @@
      "match": "possible match - unverified"
     },
     {
+     "customer": "Cass Information Systems, Inc.",
+     "gp": 393.71,
+     "match": "verified"
+    },
+    {
      "customer": "DSB Technologies",
      "gp": 295.0,
      "match": "verified"
     },
     {
      "customer": "MJ Kellner",
-     "gp": -172.5,
+     "gp": -96.5,
      "match": "possible match - unverified"
-    },
-    {
-     "customer": "Cass Information Systems, Inc.",
-     "gp": -203.74,
-     "match": "verified"
     },
     {
      "customer": "3M c/o Data2Logistics - 3MCP01 - CHI",
@@ -106,16 +106,16 @@
     },
     {
      "customer": "Novelis Corporation",
-     "gp": -2497.45,
+     "gp": -739.1,
      "match": "verified"
     }
    ]
   },
   {
    "rep": "Mia",
-   "gp": 8260.54,
-   "gp_verified": 6607.16,
-   "gp_unverified": 1653.38,
+   "gp": 8720.1,
+   "gp_verified": 6807.16,
+   "gp_unverified": 1912.94,
    "customers": [
     {
      "customer": "Ulbrich Shaped Wire",
@@ -129,7 +129,7 @@
     },
     {
      "customer": "Spectrum Foods, Inc.",
-     "gp": 1253.38,
+     "gp": 1512.94,
      "match": "possible match - unverified"
     },
     {
@@ -151,6 +151,11 @@
      "customer": "Universal White Cement",
      "gp": 250.0,
      "match": "possible match - unverified"
+    },
+    {
+     "customer": "Manufacturing & Assembly International",
+     "gp": 200.0,
+     "match": "verified"
     },
     {
      "customer": "Forge Die & Tool Corp",

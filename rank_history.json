@@ -925,23 +925,23 @@
   "2026-12-09": {
    "gp": {
     "Kili": {
-     "rank": 3,
-     "pct": 27.0
+     "rank": 4,
+     "pct": 29.0
     },
     "Nick": {
-     "rank": 5,
-     "pct": 12.7
+     "rank": 2,
+     "pct": 30.6
     },
     "Mia": {
-     "rank": 2,
-     "pct": 27.5
+     "rank": 3,
+     "pct": 29.1
     },
     "Simran": {
      "rank": 1,
-     "pct": 37.7
+     "pct": 39.5
     },
     "Addie": {
-     "rank": 4,
+     "rank": 5,
      "pct": 14.5
     },
     "Nathan": {
@@ -951,7 +951,7 @@
    },
    "gp_as_of": "2026-12-09",
    "derived": false,
-   "written_at": "2026-12-09T08:51:27-06:00"
+   "written_at": "2026-12-09T19:01:11-06:00"
   }
  }
 }
