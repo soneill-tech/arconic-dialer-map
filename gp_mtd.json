@@ -1,31 +1,31 @@
 {
  "month": "2026-12",
- "as_of": "2026-12-10",
+ "as_of": "2026-12-13",
  "source": "TPRO Summary Bot Bill To export (terminal 129) x TPRO-vs-HubSpot ownership sheet",
- "loads": 462,
- "total_gp": 115614.5,
+ "loads": 563,
+ "total_gp": 154685.05,
  "note": "Account-level GP assigned to reps via HubSpot ownership; 'possible match' rows are unverified (gp_unverified). Steve = Steve-owned (out of rep GP). Unassigned = no/unclear owner.",
- "generated_at": "2026-12-10T08:37:53-06:00",
+ "generated_at": "2026-12-13T21:30:33-06:00",
  "reps": [
   {
    "rep": "Kili",
-   "gp": 88216.72,
-   "gp_verified": 88216.72,
+   "gp": 118774.26,
+   "gp_verified": 118774.26,
    "gp_unverified": 0.0,
    "customers": [
     {
      "customer": "Arconic US, LLC c/o BLUJAY",
-     "gp": 70650.21,
+     "gp": 94131.31,
      "match": "verified"
     },
     {
      "customer": "Arconic US, LLC c/o CT Logistics Team 8",
-     "gp": 3843.78,
+     "gp": 7980.22,
      "match": "verified"
     },
     {
      "customer": "Howmet Aerospace c/o CT Logistics Team 3",
-     "gp": 13322.73,
+     "gp": 16262.73,
      "match": "verified"
     },
     {
@@ -37,26 +37,26 @@
   },
   {
    "rep": "Simran",
-   "gp": 6086.5,
-   "gp_verified": 6036.5,
-   "gp_unverified": 50.0,
+   "gp": 9017.76,
+   "gp_verified": 8597.76,
+   "gp_unverified": 420.0,
    "customers": [
     {
      "customer": "CitiTrends Inc c/o Technical Traffic Solutions",
-     "gp": 50.0,
+     "gp": 420.0,
      "match": "possible match - unverified"
     },
     {
      "customer": "Kaiser Aluminum c/o US Bank",
-     "gp": 6036.5,
+     "gp": 8597.76,
      "match": "verified"
     }
    ]
   },
   {
    "rep": "Nick",
-   "gp": 12066.18,
-   "gp_verified": 11882.68,
+   "gp": 16038.89,
+   "gp_verified": 15855.39,
    "gp_unverified": 183.5,
    "customers": [
     {
@@ -66,7 +66,7 @@
     },
     {
      "customer": "Aleris International",
-     "gp": 939.03,
+     "gp": 2404.63,
      "match": "verified"
     },
     {
@@ -101,21 +101,21 @@
     },
     {
      "customer": "MSC",
-     "gp": 11179.55,
+     "gp": 12827.01,
      "match": "verified"
     },
     {
      "customer": "Novelis Corporation",
-     "gp": -2638.57,
+     "gp": -1778.92,
      "match": "verified"
     }
    ]
   },
   {
    "rep": "Mia",
-   "gp": 8520.1,
-   "gp_verified": 6607.16,
-   "gp_unverified": 1912.94,
+   "gp": 10174.14,
+   "gp_verified": 7661.2,
+   "gp_unverified": 2512.94,
    "customers": [
     {
      "customer": "Dix Block and Supply Company Inc",
@@ -124,12 +124,12 @@
     },
     {
      "customer": "Forge Die & Tool Corp",
-     "gp": 150.0,
+     "gp": 750.0,
      "match": "possible match - unverified"
     },
     {
      "customer": "Nibco c/o US Bank",
-     "gp": 985.68,
+     "gp": 1033.13,
      "match": "verified"
     },
     {
@@ -144,7 +144,7 @@
     },
     {
      "customer": "STI Holdings, Inc. dba Stoughton Parts Sales, LLC",
-     "gp": 2046.48,
+     "gp": 3053.07,
      "match": "verified"
     },
     {
@@ -186,10 +186,21 @@
   },
   {
    "rep": "Steve",
-   "gp": 0.0,
-   "gp_verified": 0.0,
+   "gp": -45.0,
+   "gp_verified": -45.0,
    "gp_unverified": 0.0,
-   "customers": []
+   "customers": [
+    {
+     "customer": "R2 Companies",
+     "gp": 310.0,
+     "match": "Steve-owned (out of rep GP)"
+    },
+    {
+     "customer": "Vertilux, LTD",
+     "gp": -355.0,
+     "match": "Steve-owned (out of rep GP)"
+    }
+   ]
   },
   {
    "rep": "Unassigned",
