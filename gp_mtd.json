@@ -2,20 +2,20 @@
  "month": "2026-12",
  "as_of": "2026-12-14",
  "source": "TPRO Summary Bot Bill To export (terminal 129) x TPRO-vs-HubSpot ownership sheet",
- "loads": 629,
- "total_gp": 171646.74,
+ "loads": 633,
+ "total_gp": 172281.19,
  "note": "Account-level GP assigned to reps via HubSpot ownership; 'possible match' rows are unverified (gp_unverified). Steve = Steve-owned (out of rep GP). Unassigned = no/unclear owner.",
- "generated_at": "2026-12-14T12:58:15-06:00",
+ "generated_at": "2026-12-14T20:51:25-06:00",
  "reps": [
   {
    "rep": "Kili",
-   "gp": 132485.93,
-   "gp_verified": 132485.93,
+   "gp": 133070.38,
+   "gp_verified": 133070.38,
    "gp_unverified": 0.0,
    "customers": [
     {
      "customer": "Arconic US, LLC c/o BLUJAY",
-     "gp": 102118.95,
+     "gp": 102812.28,
      "match": "verified"
     },
     {
@@ -25,7 +25,7 @@
     },
     {
      "customer": "Howmet Aerospace c/o CT Logistics Team 3",
-     "gp": 21461.76,
+     "gp": 21352.88,
      "match": "verified"
     },
     {
@@ -37,8 +37,8 @@
   },
   {
    "rep": "Simran",
-   "gp": 9606.74,
-   "gp_verified": 8541.74,
+   "gp": 9656.74,
+   "gp_verified": 8591.74,
    "gp_unverified": 1065.0,
    "customers": [
     {
@@ -48,7 +48,7 @@
     },
     {
      "customer": "Kaiser Aluminum c/o US Bank",
-     "gp": 8541.74,
+     "gp": 8591.74,
      "match": "verified"
     }
    ]
