@@ -5,22 +5,17 @@
  "loads": 633,
  "total_gp": 172281.19,
  "note": "Account-level GP assigned to reps via HubSpot ownership; 'possible match' rows are unverified (gp_unverified). Steve = Steve-owned (out of rep GP). Unassigned = no/unclear owner.",
- "generated_at": "2026-12-14T20:51:25-06:00",
+ "generated_at": "2026-12-14T21:27:10-06:00",
  "reps": [
   {
    "rep": "Kili",
-   "gp": 133070.38,
-   "gp_verified": 133070.38,
+   "gp": 124565.16,
+   "gp_verified": 124565.16,
    "gp_unverified": 0.0,
    "customers": [
     {
      "customer": "Arconic US, LLC c/o BLUJAY",
      "gp": 102812.28,
-     "match": "verified"
-    },
-    {
-     "customer": "Arconic US, LLC c/o CT Logistics Team 8",
-     "gp": 8505.22,
      "match": "verified"
     },
     {
@@ -37,10 +32,15 @@
   },
   {
    "rep": "Simran",
-   "gp": 9656.74,
-   "gp_verified": 8591.74,
+   "gp": 18161.96,
+   "gp_verified": 17096.96,
    "gp_unverified": 1065.0,
    "customers": [
+    {
+     "customer": "Arconic US, LLC c/o CT Logistics Team 8",
+     "gp": 8505.22,
+     "match": "verified"
+    },
     {
      "customer": "CitiTrends Inc c/o Technical Traffic Solutions",
      "gp": 1065.0,
